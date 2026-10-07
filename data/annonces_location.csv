@@ -1,0 +1,301 @@
+id,ville,quartier,type_bien,surface_m2,chambres,etage,meuble,prix_mad,date_publication
+1,Rabat,Yacoub El Mansour,Appartement,110,3,1,non,11240,2026-09-18
+2,Tamesna,Tamesna Centre,Appartement,115,3,7,non,5510,2026-09-01
+3,Kénitra,Val Fleuri,Studio,34,0,1,non,1980,2026-09-22
+4,Témara,Ain Attig,Studio,33,0,5,non,2410,2026-09-24
+5,Kénitra,Val Fleuri,Appartement,88,2,1,non,4100,2026-09-05
+6,Kénitra,Val Fleuri,Appartement,92,2,5,non,3870,2026-09-28
+7,Rabat,Souissi,Appartement,121,3,7,non,10660,2026-09-19
+8,Tamesna,Hay Salam,Appartement,48,1,3,non,2520,2026-09-17
+9,Rabat,Agdal,Appartement,99,2,7,oui,11590,2026-09-21
+10,Tamesna,Les Jardins,Appartement,114,3,4,non,5650,2026-09-18
+11,Kénitra,Centre-ville,Appartement,96,2,6,oui,6480,2026-09-02
+12,Salé,Bettana,Appartement,121,3,7,non,8100,2026-09-30
+13,Salé,Sala Al Jadida,Appartement,107,3,7,non,6900,2026-09-18
+14,Rabat,Yacoub El Mansour,Appartement,85,2,7,non,6100,2026-09-09
+15,Tamesna,Les Jardins,Villa,186,5,0,non,12830,2026-09-03
+16,Témara,Ain Attig,Villa,234,5,0,oui,23850,2026-09-05
+17,Tamesna,Tamesna Centre,Villa,163,4,0,oui,11640,2026-09-20
+18,Salé,Tabriquet,Studio,26,0,4,non,1550,2026-09-01
+19,Témara,Harhoura,Appartement,118,3,7,non,8650,2026-09-16
+20,Kénitra,Bir Rami,Studio,34,0,1,non,1480,2026-09-26
+21,Kénitra,Bir Rami,Appartement,97,2,6,non,5010,2026-09-13
+22,Rabat,Océan,Villa,239,5,0,non,21740,2026-09-21
+23,Témara,Massira,Villa,146,4,0,oui,13280,2026-09-15
+24,Témara,Harhoura,Villa,267,5,0,non,22020,2026-09-05
+25,Kénitra,Centre-ville,Appartement,100,2,5,non,4520,2026-09-18
+26,Tamesna,Tamesna Centre,Studio,30,0,0,non,1650,2026-09-15
+27,Salé,Tabriquet,Appartement,47,1,2,non,2320,2026-09-06
+28,Salé,Tabriquet,Appartement,99,2,6,non,5290,2026-09-12
+29,Salé,Sala Al Jadida,Appartement,108,3,6,oui,6010,2026-09-15
+30,Rabat,Hassan,Appartement,112,3,4,non,11250,2026-09-01
+31,Rabat,Hassan,Appartement,127,3,5,non,12440,2026-09-01
+32,Témara,Harhoura,Appartement,90,2,3,oui,6970,2026-09-19
+33,Témara,Ain Attig,Appartement,130,3,2,oui,8240,2026-09-06
+34,Rabat,Océan,Appartement,90,2,2,non,6490,2026-09-09
+35,Kénitra,Centre-ville,Appartement,82,2,5,oui,4320,2026-09-14
+36,Témara,Hay Nahda,Appartement,46,1,0,oui,2570,2026-09-04
+37,Kénitra,Centre-ville,Appartement,89,2,5,non,4780,2026-09-30
+38,Tamesna,Tamesna Centre,Appartement,72,2,7,non,3580,2026-09-22
+39,Témara,Hay Nahda,Appartement,77,2,6,oui,6200,2026-09-24
+40,Tamesna,Tamesna Centre,Appartement,81,2,5,oui,5160,2026-09-10
+41,Tamesna,Tamesna Centre,Appartement,47,1,5,oui,2010,2026-09-06
+42,Kénitra,Ouled Oujih,Studio,26,0,2,non,1390,2026-09-01
+43,Tamesna,Les Jardins,Appartement,90,2,6,non,3680,2026-09-22
+44,Salé,Sala Al Jadida,Appartement,68,1,0,non,4570,2026-09-29
+45,Témara,Ain Attig,Appartement,74,2,0,oui,5330,2026-09-09
+46,Témara,Massira,Studio,27,0,2,non,1770,2026-09-11
+47,Kénitra,Bir Rami,Appartement,85,2,0,non,3420,2026-09-16
+48,Rabat,Souissi,Villa,270,5,0,non,36320,2026-09-23
+49,Témara,Harhoura,Villa,199,5,0,non,14340,2026-09-12
+50,Témara,Massira,Appartement,103,2,7,non,6820,2026-09-07
+51,Salé,Sala Al Jadida,Appartement,64,1,7,non,4320,2026-09-26
+52,Rabat,Hassan,Appartement,55,1,4,non,5280,2026-09-23
+53,Rabat,Yacoub El Mansour,Villa,144,4,0,non,18810,2026-09-10
+54,Kénitra,Bir Rami,Studio,37,0,6,non,2290,2026-09-17
+55,Rabat,Yacoub El Mansour,Studio,37,0,5,non,2960,2026-09-22
+56,Salé,Sala Al Jadida,Studio,34,0,4,non,1800,2026-09-07
+57,Rabat,Yacoub El Mansour,Appartement,127,3,7,non,10360,2026-09-06
+58,Kénitra,Centre-ville,Studio,35,0,2,oui,2410,2026-09-27
+59,Témara,Harhoura,Studio,34,0,3,non,2180,2026-09-05
+60,Rabat,Agdal,Villa,264,5,0,oui,39480,2026-09-13
+61,Témara,Hay Nahda,Appartement,127,3,1,oui,10600,2026-09-18
+62,Kénitra,Centre-ville,Studio,36,0,7,non,1720,2026-09-25
+63,Rabat,Océan,Appartement,84,2,4,non,6440,2026-09-14
+64,Kénitra,Val Fleuri,Appartement,86,2,7,non,3780,2026-09-08
+65,Témara,Harhoura,Appartement,89,2,6,non,5690,2026-09-05
+66,Tamesna,Tamesna Centre,Appartement,129,3,2,non,5500,2026-09-11
+67,Témara,Harhoura,Appartement,101,2,4,oui,7540,2026-09-11
+68,Salé,Sala Al Jadida,Appartement,60,1,4,oui,3820,2026-09-13
+69,Rabat,Souissi,Appartement,87,2,6,oui,9400,2026-09-30
+70,Kénitra,Val Fleuri,Appartement,99,2,5,non,4090,2026-09-24
+71,Salé,Sala Al Jadida,Studio,33,0,2,oui,2280,2026-09-27
+72,Tamesna,Hay Salam,Appartement,106,3,5,oui,6260,2026-09-04
+73,Témara,Massira,Appartement,71,2,7,non,4600,2026-09-03
+74,Kénitra,Bir Rami,Appartement,113,3,0,non,4920,2026-09-15
+75,Salé,Tabriquet,Appartement,66,1,4,oui,4120,2026-09-04
+76,Rabat,Hassan,Appartement,98,2,0,oui,10830,2026-09-30
+77,Tamesna,Les Jardins,Appartement,88,2,5,oui,4890,2026-09-16
+78,Témara,Massira,Appartement,49,1,7,oui,3440,2026-09-09
+79,Tamesna,Les Jardins,Studio,33,0,6,oui,1810,2026-09-28
+80,Rabat,Yacoub El Mansour,Appartement,127,3,4,non,11630,2026-09-17
+81,Kénitra,Bir Rami,Appartement,85,2,5,non,3550,2026-09-25
+82,Témara,Hay Nahda,Villa,275,5,0,non,20860,2026-09-30
+83,Kénitra,Bir Rami,Villa,147,4,0,non,8550,2026-09-17
+84,Salé,Bettana,Appartement,79,2,7,oui,5520,2026-09-12
+85,Tamesna,Tamesna Centre,Appartement,114,3,3,oui,6180,2026-09-24
+86,Salé,Tabriquet,Studio,26,0,0,oui,1540,2026-09-05
+87,Témara,Hay Nahda,Villa,231,5,0,oui,18150,2026-09-25
+88,Salé,Bettana,Appartement,97,2,7,non,6570,2026-09-08
+89,Kénitra,Bir Rami,Appartement,114,3,1,non,6480,2026-09-29
+90,Témara,Massira,Studio,26,0,7,oui,1510,2026-09-11
+91,Rabat,Hassan,Studio,31,0,1,non,2620,2026-09-08
+92,Salé,Sala Al Jadida,Appartement,108,3,3,non,6180,2026-09-24
+93,Tamesna,Les Jardins,Appartement,91,2,3,non,4440,2026-09-30
+94,Kénitra,Centre-ville,Appartement,56,1,3,non,2390,2026-09-12
+95,Kénitra,Val Fleuri,Appartement,59,1,2,oui,3380,2026-09-01
+96,Kénitra,Centre-ville,Villa,208,5,0,oui,14990,2026-09-16
+97,Kénitra,Bir Rami,Appartement,79,2,5,non,3410,2026-09-18
+98,Salé,Hay Karima,Villa,256,5,0,non,19860,2026-09-30
+99,Kénitra,Centre-ville,Appartement,77,2,1,non,3680,2026-09-27
+100,Témara,Hay Nahda,Appartement,55,1,0,oui,4610,2026-09-13
+101,Kénitra,Ouled Oujih,Villa,297,5,0,non,15630,2026-09-05
+102,Rabat,Agdal,Studio,27,0,2,non,2100,2026-09-24
+103,Rabat,Océan,Appartement,111,3,1,non,11180,2026-09-23
+104,Salé,Tabriquet,Appartement,105,3,3,oui,7990,2026-09-13
+105,Salé,Tabriquet,Appartement,85,2,6,oui,4900,2026-09-15
+106,Salé,Hay Karima,Appartement,120,3,7,non,6710,2026-09-16
+107,Salé,Bettana,Appartement,49,1,7,non,2510,2026-09-09
+108,Tamesna,Tamesna Centre,Appartement,119,3,0,non,6380,2026-09-17
+109,Rabat,Agdal,Appartement,72,2,1,non,6160,2026-09-26
+110,Rabat,Agdal,Appartement,98,2,6,non,7580,2026-09-09
+111,Salé,Hay Karima,Appartement,92,2,1,oui,7110,2026-09-07
+112,Kénitra,Val Fleuri,Studio,39,0,0,non,2330,2026-09-27
+113,Kénitra,Centre-ville,Appartement,49,1,3,non,3030,2026-09-10
+114,Rabat,Agdal,Studio,27,0,4,oui,2450,2026-09-16
+115,Témara,Massira,Studio,30,0,3,non,1480,2026-09-08
+116,Kénitra,Centre-ville,Appartement,56,1,3,oui,3180,2026-09-15
+117,Kénitra,Ouled Oujih,Studio,32,0,2,non,1640,2026-09-13
+118,Témara,Hay Nahda,Villa,183,5,0,non,11540,2026-09-24
+119,Salé,Sala Al Jadida,Villa,285,5,0,non,23440,2026-09-28
+120,Salé,Hay Karima,Appartement,86,2,2,non,4030,2026-09-27
+121,Tamesna,Les Jardins,Studio,40,0,6,non,1710,2026-09-03
+122,Kénitra,Ouled Oujih,Studio,33,0,3,oui,2270,2026-09-20
+123,Kénitra,Centre-ville,Appartement,117,3,2,oui,6990,2026-09-11
+124,Salé,Tabriquet,Appartement,120,3,1,oui,7680,2026-09-20
+125,Kénitra,Ouled Oujih,Villa,262,5,0,oui,16790,2026-09-05
+126,Tamesna,Tamesna Centre,Villa,145,4,0,non,7910,2026-09-13
+127,Rabat,Agdal,Appartement,60,1,1,oui,5550,2026-09-28
+128,Tamesna,Les Jardins,Villa,252,5,0,non,16620,2026-09-09
+129,Tamesna,Tamesna Centre,Appartement,97,2,7,oui,4720,2026-09-04
+130,Kénitra,Val Fleuri,Appartement,71,2,3,non,3310,2026-09-08
+131,Témara,Ain Attig,Studio,28,0,3,non,1800,2026-09-07
+132,Kénitra,Val Fleuri,Appartement,114,3,6,non,5450,2026-09-08
+133,Salé,Tabriquet,Appartement,49,1,3,oui,3660,2026-09-15
+134,Tamesna,Hay Salam,Appartement,52,1,4,non,2710,2026-09-11
+135,Kénitra,Ouled Oujih,Appartement,97,2,3,non,5250,2026-09-26
+136,Kénitra,Val Fleuri,Appartement,89,2,6,non,3590,2026-09-13
+137,Kénitra,Centre-ville,Appartement,91,2,3,non,4410,2026-09-04
+138,Salé,Sala Al Jadida,Studio,40,0,6,non,2570,2026-09-17
+139,Salé,Sala Al Jadida,Appartement,114,3,1,non,5350,2026-09-04
+140,Tamesna,Tamesna Centre,Appartement,126,3,1,non,5360,2026-09-04
+141,Rabat,Agdal,Appartement,129,3,2,non,10810,2026-09-27
+142,Salé,Hay Karima,Appartement,115,3,7,oui,6410,2026-09-12
+143,Salé,Sala Al Jadida,Studio,39,0,1,non,2250,2026-09-25
+144,Salé,Sala Al Jadida,Studio,39,0,6,non,1780,2026-09-02
+145,Tamesna,Tamesna Centre,Appartement,57,1,0,non,2550,2026-09-09
+146,Kénitra,Bir Rami,Appartement,99,2,1,non,4340,2026-09-20
+147,Kénitra,Ouled Oujih,Appartement,78,2,6,non,4340,2026-09-30
+148,Rabat,Océan,Appartement,126,3,1,non,11550,2026-09-14
+149,Kénitra,Bir Rami,Appartement,84,2,3,non,4500,2026-09-17
+150,Tamesna,Hay Salam,Appartement,116,3,4,non,4860,2026-09-28
+151,Témara,Massira,Studio,39,0,2,non,2420,2026-09-10
+152,Rabat,Océan,Appartement,76,2,0,non,6910,2026-09-23
+153,Témara,Ain Attig,Appartement,126,3,1,non,7430,2026-09-20
+154,Tamesna,Hay Salam,Appartement,58,1,5,non,3250,2026-09-15
+155,Kénitra,Ouled Oujih,Appartement,93,2,5,oui,5140,2026-09-26
+156,Témara,Hay Nahda,Appartement,46,1,5,non,2260,2026-09-28
+157,Témara,Massira,Appartement,114,3,0,oui,7460,2026-09-13
+158,Témara,Hay Nahda,Villa,205,5,0,oui,16520,2026-09-08
+159,Salé,Hay Karima,Studio,36,0,7,oui,2450,2026-09-10
+160,Salé,Hay Karima,Studio,38,0,3,oui,3000,2026-09-26
+161,Rabat,Yacoub El Mansour,Villa,239,5,0,oui,30320,2026-09-24
+162,Rabat,Souissi,Appartement,81,2,6,non,7230,2026-09-07
+163,Rabat,Hassan,Appartement,64,1,4,non,6760,2026-09-20
+164,Tamesna,Les Jardins,Appartement,53,1,7,non,2350,2026-09-15
+165,Salé,Bettana,Appartement,81,2,1,non,4430,2026-09-24
+166,Tamesna,Hay Salam,Appartement,64,1,3,oui,3790,2026-09-10
+167,Rabat,Agdal,Appartement,69,1,7,non,5640,2026-09-28
+168,Rabat,Océan,Appartement,130,3,1,oui,11420,2026-09-09
+169,Rabat,Hassan,Appartement,116,3,1,non,8210,2026-09-15
+170,Kénitra,Centre-ville,Appartement,62,1,2,oui,3740,2026-09-13
+171,Témara,Massira,Appartement,105,3,5,oui,8270,2026-09-16
+172,Rabat,Yacoub El Mansour,Villa,292,5,0,oui,46260,2026-09-02
+173,Kénitra,Ouled Oujih,Appartement,73,2,4,non,4430,2026-09-05
+174,Témara,Ain Attig,Appartement,58,1,3,oui,3670,2026-09-03
+175,Tamesna,Tamesna Centre,Appartement,83,2,2,non,4170,2026-09-30
+176,Rabat,Yacoub El Mansour,Appartement,100,2,1,non,9300,2026-09-01
+177,Rabat,Agdal,Villa,191,5,0,oui,28600,2026-09-09
+178,Tamesna,Hay Salam,Villa,245,5,0,non,14950,2026-09-08
+179,Rabat,Souissi,Appartement,118,3,7,non,10230,2026-09-02
+180,Témara,Ain Attig,Appartement,70,2,4,non,4350,2026-09-18
+181,Rabat,Yacoub El Mansour,Appartement,47,1,6,non,4420,2026-09-02
+182,Tamesna,Les Jardins,Studio,40,0,6,oui,2510,2026-09-04
+183,Témara,Harhoura,Studio,38,0,3,non,2110,2026-09-15
+184,Rabat,Hassan,Studio,40,0,5,oui,4720,2026-09-27
+185,Salé,Sala Al Jadida,Appartement,83,2,2,oui,5220,2026-09-27
+186,Tamesna,Tamesna Centre,Appartement,70,2,1,non,3720,2026-09-20
+187,Kénitra,Bir Rami,Appartement,118,3,7,oui,6400,2026-09-24
+188,Témara,Harhoura,Appartement,69,1,4,oui,4790,2026-09-24
+189,Salé,Hay Karima,Villa,299,5,0,non,25200,2026-09-09
+190,Témara,Ain Attig,Appartement,125,3,0,oui,10350,2026-09-11
+191,Rabat,Agdal,Appartement,112,3,6,non,9410,2026-09-23
+192,Témara,Massira,Studio,26,0,2,oui,1700,2026-09-08
+193,Témara,Massira,Appartement,79,2,0,non,5730,2026-09-25
+194,Tamesna,Les Jardins,Appartement,111,3,1,non,4290,2026-09-13
+195,Rabat,Agdal,Studio,27,0,5,non,2410,2026-09-24
+196,Kénitra,Ouled Oujih,Studio,26,0,0,non,1070,2026-09-21
+197,Salé,Hay Karima,Studio,40,0,0,non,2350,2026-09-15
+198,Rabat,Océan,Studio,29,0,7,oui,2550,2026-09-15
+199,Rabat,Agdal,Studio,34,0,7,non,3000,2026-09-29
+200,Tamesna,Les Jardins,Villa,242,5,0,non,17050,2026-09-13
+201,Salé,Tabriquet,Appartement,55,1,0,oui,3170,2026-09-02
+202,Rabat,Hassan,Appartement,45,1,3,oui,3530,2026-09-13
+203,Salé,Bettana,Appartement,56,1,6,non,2930,2026-09-06
+204,Kénitra,Val Fleuri,Studio,26,0,1,non,1120,2026-09-02
+205,Kénitra,Val Fleuri,Appartement,64,1,7,non,3810,2026-09-20
+206,Salé,Hay Karima,Appartement,124,3,2,oui,9270,2026-09-24
+207,Salé,Hay Karima,Studio,26,0,2,non,1580,2026-09-17
+208,Tamesna,Hay Salam,Studio,28,0,2,non,1500,2026-09-20
+209,Rabat,Souissi,Villa,265,5,0,non,32190,2026-09-27
+210,Témara,Harhoura,Appartement,114,3,5,oui,7690,2026-09-27
+211,Témara,Massira,Studio,40,0,6,non,2480,2026-09-19
+212,Tamesna,Hay Salam,Studio,27,0,2,oui,1400,2026-09-22
+213,Salé,Tabriquet,Appartement,73,2,6,non,3490,2026-09-19
+214,Rabat,Yacoub El Mansour,Villa,296,5,0,non,28720,2026-09-24
+215,Salé,Bettana,Appartement,84,2,2,non,3750,2026-09-05
+216,Tamesna,Hay Salam,Studio,32,0,7,non,1170,2026-09-26
+217,Kénitra,Centre-ville,Appartement,91,2,0,non,5440,2026-09-18
+218,Kénitra,Centre-ville,Appartement,116,3,7,oui,5700,2026-09-15
+219,Kénitra,Ouled Oujih,Studio,28,0,3,oui,1740,2026-09-28
+220,Salé,Sala Al Jadida,Appartement,91,2,6,non,4440,2026-09-17
+221,Salé,Tabriquet,Villa,241,5,0,non,18770,2026-09-04
+222,Kénitra,Ouled Oujih,Appartement,58,1,2,oui,3460,2026-09-13
+223,Rabat,Yacoub El Mansour,Appartement,47,1,2,oui,4800,2026-09-13
+224,Kénitra,Ouled Oujih,Villa,192,5,0,oui,12300,2026-09-25
+225,Tamesna,Hay Salam,Appartement,86,2,0,oui,5300,2026-09-12
+226,Rabat,Souissi,Studio,26,0,6,oui,3040,2026-09-03
+227,Tamesna,Tamesna Centre,Studio,28,0,2,non,1500,2026-09-08
+228,Témara,Ain Attig,Studio,35,0,5,oui,2870,2026-09-18
+229,Rabat,Agdal,Appartement,86,2,4,oui,8190,2026-09-07
+230,Rabat,Hassan,Studio,36,0,0,oui,3380,2026-09-01
+231,Témara,Harhoura,Villa,170,4,0,oui,15850,2026-09-20
+232,Témara,Harhoura,Appartement,110,3,3,oui,8010,2026-09-26
+233,Salé,Tabriquet,Villa,243,5,0,non,14410,2026-09-12
+234,Salé,Sala Al Jadida,Appartement,61,1,2,oui,3460,2026-09-07
+235,Tamesna,Hay Salam,Appartement,113,3,7,non,4170,2026-09-01
+236,Témara,Massira,Appartement,66,1,4,non,4090,2026-09-10
+237,Salé,Tabriquet,Appartement,102,2,6,oui,7780,2026-09-20
+238,Tamesna,Hay Salam,Appartement,125,3,7,non,4600,2026-09-15
+239,Rabat,Océan,Studio,32,0,6,non,2990,2026-09-01
+240,Témara,Massira,Appartement,91,2,7,oui,6190,2026-09-14
+241,Témara,Harhoura,Appartement,74,2,3,non,5400,2026-09-13
+242,Kénitra,Val Fleuri,Appartement,104,2,1,oui,6820,2026-09-10
+243,Témara,Harhoura,Appartement,121,3,4,non,5950,2026-09-15
+244,Salé,Sala Al Jadida,Studio,38,0,3,non,2540,2026-09-13
+245,Rabat,Océan,Appartement,94,2,6,non,7860,2026-09-18
+246,Rabat,Hassan,Appartement,112,3,2,oui,13420,2026-09-19
+247,Tamesna,Les Jardins,Studio,30,0,0,non,1400,2026-09-14
+248,Kénitra,Val Fleuri,Appartement,123,3,7,oui,5680,2026-09-14
+249,Rabat,Agdal,Studio,29,0,2,non,2920,2026-09-03
+250,Tamesna,Les Jardins,Villa,177,5,0,non,10710,2026-09-06
+251,Tamesna,Les Jardins,Appartement,51,1,6,non,2670,2026-09-28
+252,Témara,Ain Attig,Studio,39,0,7,oui,3280,2026-09-09
+253,Salé,Sala Al Jadida,Studio,31,0,1,non,1730,2026-09-15
+254,Kénitra,Bir Rami,Studio,34,0,1,non,2000,2026-09-28
+255,Témara,Harhoura,Appartement,127,3,6,non,8300,2026-09-03
+256,Kénitra,Bir Rami,Villa,287,5,0,oui,19190,2026-09-03
+257,Salé,Tabriquet,Appartement,95,2,6,non,4550,2026-09-15
+258,Rabat,Souissi,Studio,31,0,1,oui,3200,2026-09-03
+259,Témara,Massira,Appartement,130,3,2,non,8930,2026-09-05
+260,Kénitra,Ouled Oujih,Studio,40,0,4,oui,2240,2026-09-16
+261,Kénitra,Ouled Oujih,Appartement,105,3,1,non,5150,2026-09-11
+262,Salé,Hay Karima,Appartement,49,1,6,non,2470,2026-09-28
+263,Rabat,Yacoub El Mansour,Studio,36,0,4,non,3590,2026-09-14
+264,Témara,Hay Nahda,Appartement,113,3,4,oui,8910,2026-09-01
+265,Tamesna,Tamesna Centre,Appartement,111,3,5,oui,5330,2026-09-01
+266,Rabat,Agdal,Studio,32,0,1,non,2630,2026-09-09
+267,Rabat,Yacoub El Mansour,Appartement,70,2,7,non,7180,2026-09-11
+268,Kénitra,Ouled Oujih,Appartement,46,1,1,oui,2800,2026-09-23
+269,Témara,Massira,Villa,219,5,0,non,16480,2026-09-30
+270,Tamesna,Tamesna Centre,Appartement,130,3,3,non,6350,2026-09-02
+271,Salé,Tabriquet,Appartement,118,3,0,non,6970,2026-09-21
+272,Rabat,Hassan,Appartement,109,3,0,oui,11420,2026-09-29
+273,Rabat,Souissi,Appartement,67,1,3,non,5150,2026-09-21
+274,Kénitra,Ouled Oujih,Appartement,117,3,5,non,4930,2026-09-29
+275,Témara,Hay Nahda,Studio,39,0,4,oui,3020,2026-09-11
+276,Kénitra,Ouled Oujih,Appartement,122,3,0,non,5890,2026-09-30
+277,Tamesna,Les Jardins,Appartement,62,1,5,oui,2960,2026-09-03
+278,Kénitra,Val Fleuri,Appartement,98,2,3,oui,6140,2026-09-03
+279,Salé,Tabriquet,Appartement,91,2,0,non,5580,2026-09-14
+280,Tamesna,Tamesna Centre,Appartement,114,3,1,non,5620,2026-09-03
+281,Tamesna,Les Jardins,Appartement,55,1,4,oui,2310,2026-09-15
+282,Tamesna,Tamesna Centre,Appartement,69,1,6,non,2590,2026-09-10
+283,Témara,Massira,Studio,38,0,1,non,2060,2026-09-02
+284,Tamesna,Les Jardins,Appartement,85,2,6,non,3240,2026-09-07
+285,Kénitra,Centre-ville,Appartement,91,2,4,non,5660,2026-09-17
+286,Rabat,Souissi,Appartement,89,2,6,non,6440,2026-09-05
+287,Témara,Hay Nahda,Appartement,96,2,4,oui,7880,2026-09-06
+288,Kénitra,Centre-ville,Appartement,115,3,5,oui,8220,2026-09-26
+289,Salé,Sala Al Jadida,Appartement,125,3,7,non,7990,2026-09-18
+290,Rabat,Yacoub El Mansour,Appartement,93,2,7,non,8360,2026-09-13
+291,Rabat,Souissi,Appartement,103,2,5,oui,9590,2026-09-01
+292,Témara,Ain Attig,Appartement,82,2,3,non,5540,2026-09-16
+293,Rabat,Hassan,Appartement,108,3,5,oui,10310,2026-09-09
+294,Témara,Harhoura,Appartement,103,2,1,non,5670,2026-09-14
+295,Témara,Ain Attig,Studio,31,0,2,oui,2260,2026-09-06
+296,Salé,Hay Karima,Appartement,71,2,5,non,3180,2026-09-16
+297,Tamesna,Tamesna Centre,Appartement,88,2,4,non,4210,2026-09-04
+298,Tamesna,Hay Salam,Appartement,118,3,2,non,4760,2026-09-17
+299,Salé,Hay Karima,Studio,27,0,7,non,1380,2026-09-24
+300,Témara,Ain Attig,Studio,28,0,1,oui,1730,2026-09-07
