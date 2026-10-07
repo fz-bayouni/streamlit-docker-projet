@@ -1,0 +1,26 @@
+# Caches Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environnement et secrets locaux
+.env
+.venv/
+venv/
+.streamlit/secrets.toml
+
+# Modèles générés par l'entraînement
+models/
+
+# Journaux et fichiers temporaires
+*.log
+*.tmp
+
+# Fichiers de l'éditeur
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+~$*
