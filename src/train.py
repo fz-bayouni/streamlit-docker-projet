@@ -30,6 +30,7 @@ if os.path.exists(model_path) and not FORCE:
 
 os.makedirs(MODEL_DIR, exist_ok=True)
 df = pd.read_csv(DATA_FILE)
+raw = df.copy()
 df["meuble"] = (df["meuble"] == "oui").astype(int)
 print(f"[train] {len(df)} lignes lues depuis {DATA_FILE}")
 
@@ -47,6 +48,14 @@ mae, r2 = float(mean_absolute_error(y_test, pred)), float(r2_score(y_test, pred)
 print(f"[train] MAE = {mae:.0f} MAD | R2 = {r2:.3f}")
 
 joblib.dump(model, model_path)
+raw.to_csv(os.path.join(MODEL_DIR, "dataset.csv"), index=False)  # utilisé par l'onglet « Les données »
+
+# Importance de chaque variable (les colonnes One-Hot d'une même variable sont regroupées)
+importances = {}
+for nom, v in zip(model.named_steps["prep"].get_feature_names_out(), model.named_steps["rf"].feature_importances_):
+    base = nom.split("__", 1)[1]
+    cle = next((c for c in CAT if base.startswith(c + "_")), base)
+    importances[cle] = importances.get(cle, 0.0) + float(v)
 meta = {
     "trained_at": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
     "sklearn_version": sklearn.__version__,
@@ -55,6 +64,9 @@ meta = {
     "quartiers": {v: sorted(g["quartier"].unique().tolist()) for v, g in df.groupby("ville")},
     "types": sorted(df["type_bien"].unique().tolist()),
     "surface": [int(df["surface_m2"].min()), int(df["surface_m2"].max())],
+    "prix_min": int(df[TARGET].min()), "prix_max": int(df[TARGET].max()),
+    "prix_moyen_global": round(float(df[TARGET].mean())),
+    "importances": importances,
     "prix_moyen_par_ville": {k: round(v) for k, v in df.groupby("ville")[TARGET].mean().sort_values(ascending=False).items()},
 }
 with open(meta_path, "w", encoding="utf-8") as f:

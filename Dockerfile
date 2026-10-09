@@ -12,7 +12,8 @@ WORKDIR /app
 COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
 
-# Puis notre code
+# Puis notre code et le thème de l'application
+COPY .streamlit/ ./.streamlit/
 COPY src/ ./src/
 
 # Port de Streamlit
