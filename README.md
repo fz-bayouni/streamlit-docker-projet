@@ -33,6 +33,7 @@ streamlit-docker-projet/
 ├── docker-compose.yml
 ├── Dockerfile            # écrit par moi (FROM, WORKDIR, COPY, RUN, EXPOSE, CMD)
 ├── .dockerignore
+├── .streamlit/config.toml  # thème bleu, mode clair
 ├── requirements.txt
 ├── generate_dataset.py   # génère le CSV synthétique
 ├── data/annonces_location.csv
@@ -57,10 +58,12 @@ Au premier lancement, Docker construit l'image (quelques minutes) puis le `train
 
 ## Utiliser l'application
 
-1. Choisir la ville, le quartier, le type de bien, la surface, etc. dans la barre latérale
-2. Cliquer sur **Estimer le loyer** : le loyer estimé et une fourchette s'affichent
-3. Onglet **Performance du modèle** : MAE, R², taille des jeux d'entraînement et de test
-4. Onglet **Prix moyens par ville** : graphique des loyers moyens
+1. Décrire le bien dans la colonne de gauche (ville, quartier, type, surface, chambres, étage, meublé) : **l'estimation se met à jour toute seule**
+2. Onglet **Estimation** : loyer estimé en grand, fourchette d'erreur, prix au m², écart avec la moyenne de la ville, et courbe « loyer selon la surface » où le point marque votre bien
+3. Onglet **Le modèle** : erreur moyenne (MAE), score R², variables les plus importantes, et le rôle de chaque service Docker
+4. Onglet **Les données** : nuage de points des 300 annonces par ville, avec votre bien en losange, et tableau détaillé
+
+Le thème (bleu, mode clair) est défini dans `.streamlit/config.toml` et dans le CSS de `src/app.py`.
 
 ## Vérifier la persistance (volume)
 
@@ -69,6 +72,8 @@ docker compose down        # supprime les conteneurs, le volume reste
 docker compose up          # le trainer détecte le modèle existant : pas de ré-entraînement
 docker volume ls           # on voit le volume ..._model_data
 ```
+
+> Si vous avez déjà lancé une version précédente du projet, supprimez l'ancien modèle pour que les nouveaux onglets fonctionnent : `docker compose down -v` puis `docker compose up --build`.
 
 Pour forcer un nouvel entraînement (par exemple après avoir changé le CSV) :
 
